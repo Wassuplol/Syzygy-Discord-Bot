@@ -1,0 +1,106 @@
+```
+# Dependencies
+node_modules/
+
+# Build artifacts
+dist/
+build/
+target/
+
+# TypeScript
+*.tsbuildinfo
+*.js.map
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+*.coverage
+
+# Python (if present)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.nyc_output/
+.pytest_cache/
+.mypy_cache/
+
+# Java (if present)
+*.class
+*.jar
+*.war
+*.ear
+.DS_Store
+target/
+.gradle/
+!gradle.properties
+*.jks
+*.keystore
+!src/main/resources/keystore.jks
+
+# Node.js (if present)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+node_modules/
+dist/
+build/
+coverage/
+.nyc_output/
+!.env
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env.*
+!package-lock.json
+!yarn.lock
+.npm
+.npmignore
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+yarn-instabug*
+.yarn-integrity
+.yarn-metadata.json
+node-pre-gyp/
+node_modules/.bin/
+.nyc_output/
+coverage/
+*.lcov
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+```

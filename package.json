@@ -1,0 +1,54 @@
+{
+  "name": "project-syzygy",
+  "version": "1.0.0",
+  "description": "Ultimate open-source Discord moderation bot with zero-cost premium features",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node src/index.ts",
+    "start": "node dist/index.js",
+    "lint": "eslint src --ext .ts",
+    "lint:fix": "eslint src --ext .ts --fix",
+    "format": "prettier --write .",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "prepare": "husky install"
+  },
+  "keywords": [
+    "discord",
+    "moderation",
+    "bot",
+    "open-source",
+    "typescript"
+  ],
+  "author": "Project Syzygy Contributors",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/project-syzygy.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/project-syzygy/issues"
+  },
+  "homepage": "https://github.com/your-username/project-syzygy#readme",
+  "devDependencies": {
+    "@types/node": "^18.17.0",
+    "@typescript-eslint/eslint-plugin": "^6.0.0",
+    "@typescript-eslint/parser": "^6.0.0",
+    "eslint": "^8.45.0",
+    "eslint-config-prettier": "^8.8.0",
+    "husky": "^8.0.3",
+    "jest": "^29.6.0",
+    "prettier": "^2.8.8",
+    "ts-jest": "^29.1.0",
+    "ts-node": "^10.9.1",
+    "typescript": "^5.1.6"
+  },
+  "dependencies": {
+    "discord.js": "^14.13.0",
+    "pg": "^8.11.0",
+    "redis": "^4.6.7",
+    "dotenv": "^16.3.1",
+    "zod": "^3.21.4"
+  }
+}
