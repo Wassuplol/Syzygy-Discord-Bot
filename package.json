@@ -1,6 +1,6 @@
 {
   "name": "project-syzygy",
-  "version": "1.0.0",
+  "version": "1.1.1",
   "description": "Ultimate open-source Discord moderation bot with zero-cost premium features",
   "main": "dist/index.js",
   "scripts": {
